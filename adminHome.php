@@ -4,7 +4,6 @@ include "adminHeader.php";
 include "connection.php";
 $uid = $_SESSION['uid'];
 $uname = $_SESSION['uname'];
-
 ?>
 
 <main id="main">
@@ -35,8 +34,8 @@ $uname = $_SESSION['uname'];
         </div>
     </section>
 
-    ======= Contact Section ======= -->
-    <!-- <section id="contact" class="contact">
+   <!-- ======= Contact Section ======= -->
+    <!-- <section id="contact" class="contact"-->
         <div class="container" data-aos="fade-up" data-aos-delay="100">
 
 
@@ -57,12 +56,12 @@ $uname = $_SESSION['uname'];
                         <div class="text-center"><button type="submit" name="submit" class="btn btn-warning">Login</button></div>
                     </form>
                 </div>
-                 End Contact Form
+                 <!--End Contact Form-->
 
     </div>
 
     </div>
-    </section> -->
+    </section> 
 
 </main><!-- End #main -->
 

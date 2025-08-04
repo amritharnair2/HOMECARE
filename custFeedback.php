@@ -3,8 +3,6 @@ session_start();
 include "custHeader.php";
 include "connection.php";
 $uid = $_SESSION['uid'];
-$uname = $_SESSION['uname'];
-
 $qryCust = "SELECT * FROM `bookings`b, `nurses`n, `service`s WHERE b.`cid`='$uid' AND b.`nid`=n.`nid` AND b.`sid`=s.`sid`";
 $result = mysqli_query($con, $qryCust);
 
@@ -15,7 +13,6 @@ if (isset($_GET['rating'])) {
 }
 
 ?>
-
 <main id="main">
 
     <section class="hero-section inner-page">
@@ -57,7 +54,9 @@ if (isset($_GET['rating'])) {
                                 <?php
                                 while ($row = mysqli_fetch_array($result)) {
                                 ?>
-                                    <option value="<?php echo $row['nid'] ?>"><?php echo "$row[name] - $row[service]" ?></option>
+                                <option value="<?php include "connection.php";
+                                    echo $row['nid'] ?>"><?php include "connection.php";
+                                 echo "$row[name]- $row[service]" ?></option>
                                 <?php
                                 }
 
@@ -65,9 +64,9 @@ if (isset($_GET['rating'])) {
                             </select>
                         </div>
                     </div>
-                    <!-- <div class="form-group mb-3 ">
+                <!--<div class="form-group mb-3 ">
                 <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
-              </div> -->
+              </div>--> 
 
                     <div class="form-group mb-3 ">
                         <?php if ($rating == "5") { ?>
@@ -114,7 +113,8 @@ if (isset($_GET['rating'])) {
 
                     <div class="text-center"><button type="submit" name="submit" class="btn btn-warning">Submit</button></div>
                 </form>
-            </div><!-- End Contact Form -->
+            </div>
+            <!-- End Contact Form -->
 
         </div>
     </div>
@@ -123,9 +123,6 @@ if (isset($_GET['rating'])) {
     <!-- ======= Contact Section ======= -->
     <!-- <section id="contact" class="contact">
         <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-
-
             <div class="row gy-4 mt-1">
                 <div class="col-lg-6" style="margin: auto;">
                     <form action="" method="post">
@@ -137,9 +134,7 @@ if (isset($_GET['rating'])) {
                                 <input type="password" class="form-control" name="password" id="email" placeholder="Password" required>
                             </div>
                         </div>
-
-
-                        <div class="text-center"><button type="submit" name="submit" class="btn btn-warning">Login</button></div>
+                     <div class="text-center"><button type="submit" name="submit" class="btn btn-warning">Login</button></div>
                     </form>
                 </div> End Contact Form -->
 

@@ -87,7 +87,7 @@ $count = mysqli_num_rows($res);
                             <td>$row[address]</td>
                             <td>$row[service]</td>
                             <td>$row[cost]</td>
-                            <td><a href='$row[docs]' target='_blank'> Documents</a></td>
+                            <td><a href='$row[docs]'> Documents</a></td>
                             <td>$row[status]</td>
                             </tr>";
                             }

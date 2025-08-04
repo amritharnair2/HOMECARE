@@ -41,7 +41,7 @@ $user = $rowCust['name'];
     </section>
 
     <!-- ======= Contact Section ======= -->
-    <!-- <section id="contact" class="contact">
+    <!-- <section id="contact" class="contact"-->
         <div class="container" data-aos="fade-up" data-aos-delay="100">
 
 
@@ -66,7 +66,7 @@ $user = $rowCust['name'];
     </div>
 
     </div>
-    </section> -->
+    </section> 
 
 </main><!-- End #main -->
 

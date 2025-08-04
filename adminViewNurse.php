@@ -75,7 +75,7 @@ $rejCount = mysqli_num_rows($resRej);
                             <td>$row[address]</td>
                             <td>$row[qualification]</td>
                             <td>$row[experience]</td>
-                            <td><a href='$row[doc]' target='_blank'>Document</a></td>
+                            <td><a href='$row[doc]'>Document</a></td>
                             <td><a href='adminUpdateStatus.php?id=$row[lid]&status=Active&url=adminViewNurse.php'>Approve</a></td>
                             <td><a href='adminUpdateStatus.php?id=$row[lid]&status=Rejected&url=adminViewNurse.php'>Reject</a></td>
                             </tr>";
@@ -117,7 +117,7 @@ $rejCount = mysqli_num_rows($resRej);
                                 <td>$row[address]</td>
                                 <td>$row[qualification]</td>
                                 <td>$row[experience]</td>
-                            <td><a href='$row[doc]' target='_blank'>Document</a></td>
+                            <td><a href='$row[doc]'>Document</a></td>
 
                             <td><a href='adminUpdateStatus.php?id=$row[lid]&status=Rejected&url=adminViewNurse.php'>Reject</a></td>
                             </tr>";
@@ -159,7 +159,7 @@ $rejCount = mysqli_num_rows($resRej);
                                 <td>$row[address]</td>
                                 <td>$row[qualification]</td>
                                 <td>$row[experience]</td>
-                            <td><a href='$row[doc]' target='_blank'>Document</a></td>
+                            <td><a href='$row[doc]'>Document</a></td>
 
                             <td><a href='adminUpdateStatus.php?id=$row[lid]&status=Active&url=adminViewNurse.php'>Activate</a></td>
                             </tr>";

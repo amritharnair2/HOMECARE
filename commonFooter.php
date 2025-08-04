@@ -2,7 +2,7 @@
 			<div class="container">
 				<div class="row">
 					<div class="col-md-4 mb-4 mb-md-0">
-						<h3>About Angle Homes</h3>
+						<h3>About WeCareU</h3>
 						<p>
 						Home care nurses provide care to patients in their homes under the guidance of a physician.
 They perform regular visits where they monitor the patient’s condition,
@@ -16,7 +16,7 @@ each visit.
 							<a href="#"><span class="bi bi-instagram"></span></a>
 							<a href="#"><span class="bi bi-linkedin"></span></a>
 						</p>
-					<!-- </div>
+					</div>
 					<div class="col-md-7 ms-auto">
 						<div class="row site-section pt-0">
 							<div class="col-md-4 mb-4 mb-md-0">
@@ -46,21 +46,16 @@ each visit.
 							</div>
 						</div>
 					</div>
-				</div> -->
+				</div>
 
 				<div class="row justify-content-center text-center">
 					<div class="col-md-7">
 						<p class="copyright">
-							&copy; Copyright Angle Homes. All Rights Reserved
+							&copy; Copyright WeCareU. All Rights Reserved
 						</p>
 						<div class="credits">
-							<!--
-            All the links in the footer should remain intact.
-            You can delete the links only if you purchased the pro version.
-            Licensing information: https://bootstrapmade.com/license/
-            Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/buy/?theme=Angle Homes
-          -->
-							Designed by <a href="https://bootstrapmade.com/">Deepak</a>
+							
+						
 						</div>
 					</div>
 				</div>

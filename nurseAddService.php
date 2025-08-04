@@ -4,7 +4,6 @@ include "nurseHeader.php";
 include "connection.php";
 $uid = $_SESSION['uid'];
 $uname = $_SESSION['uname'];
-
 ?>
 
 <main id="main">
@@ -79,12 +78,12 @@ if (isset($_POST['submit'])) {
     $service = $_POST['service'];
     $cost = $_POST['cost'];
 
-    $folder = './images/';
+    $folder = './docs/';
     $file = $folder . basename($_FILES['txtFile']['name']);
     move_uploaded_file($_FILES['txtFile']['tmp_name'], $file);
 
     $qry = "INSERT INTO `service` (`service`,`docs`,`cost`,`nid`) VALUES ('$service','$file','$cost','$uid')";
-    if (mysqli_query($con, $qry) == TRUE) {
+    if (mysqli_query($con, $qry)) {
         echo "<script>alert('Service Added Successfully')</script>";
     } else {
         echo "<script>alert('Error Occured')</script>";

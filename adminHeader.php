@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
 
-    <title>Angles IN Homes</title>
+    <title>WeCareU</title>
     <meta content="" name="description" />
     <meta content="" name="keywords" />
 
@@ -26,12 +26,6 @@
     <!-- Template Main CSS File -->
     <link href="assets/css/style.css" rel="stylesheet" />
 
-    <!-- =======================================================
-  * Template Name: Angle Homes - v4.9.0
-  * Template URL: https://bootstrapmade.com/Angle Homes-bootstrap-app-landing-page-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
 <body>
@@ -39,7 +33,7 @@
     <header id="header" class="fixed-top d-flex align-items-center">
         <div class="container d-flex justify-content-between align-items-center">
             <div class="logo">
-                <h1><a href="index.html">Angles IN Homes</a></h1>
+                <h1><a href="index.html">WeCareU</a></h1>
                 <!-- Uncomment below if you prefer to use an image logo -->
                 <!-- <a href="index.html"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
             </div>
@@ -50,17 +44,17 @@
                     <li><a href="adminViewNurse.php">Nurse</a></li>
                     <li><a href="adminViewCustomers.php">Customers</a></li>
                     <li><a href="login.php">Logout</a></li>
-                    <!-- <li class="dropdown">
+                    <li><a href="contact.html">connect</a></li>
+                    <!--li class="dropdown">
 							<a href="#"
 								><span>Drop Down</span> <i class="bi bi-chevron-down"></i
 							></a>
 							<ul>
 								<li><a href="#">Drop Down 1</a></li>
 								<li class="dropdown">
-									<a href="#"
-										><span>Deep Drop Down</span>
-										<i class="bi bi-chevron-right"></i
-									></a>
+									<a href="#">
+                                        <span>Deep Drop Down</span>
+										<i class="bi bi-chevron-right"></i></a>
 									<ul>
 										<li><a href="#">Deep Drop Down 1</a></li>
 										<li><a href="#">Deep Drop Down 2</a></li>
@@ -73,10 +67,10 @@
 								<li><a href="#">Drop Down 3</a></li>
 								<li><a href="#">Drop Down 4</a></li>
 							</ul>
-						</li> -->
+						</li--> 
                 </ul>
                 <i class="bi bi-list mobile-nav-toggle"></i>
             </nav>
-            <!-- .navbar -->
+            <!-- navbar -->
         </div>
     </header>

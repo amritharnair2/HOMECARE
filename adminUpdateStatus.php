@@ -11,3 +11,4 @@ if ($res) {
 } else {
     echo "<script>alert('Error Occured...');location='$url'</script>";
 }
+?>

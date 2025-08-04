@@ -52,7 +52,7 @@ if ($utype == 'Admin') {
     </section>
 
     <!-- ======= Contact Section ======= -->
-    <!-- <section id="contact" class="contact">
+    <!-- <section id="contact" class="contact"-->
         <div class="container" data-aos="fade-up" data-aos-delay="100">
 
 
@@ -77,7 +77,7 @@ if ($utype == 'Admin') {
     </div>
 
     </div>
-    </section> -->
+    </section>
 
 </main><!-- End #main -->
 

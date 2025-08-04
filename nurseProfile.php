@@ -130,12 +130,12 @@ if (isset($_POST['submit'])) {
         $qry = "UPDATE `nurses` SET `name`='$name',`email`='$email',`phone`='$phone',`address`='$address',`district`='$district',`qualification`='$qual',`experience`='$exp' WHERE `nid`='$uid'";
         $qryLog = "UPDATE `login` SET `password`='$password' WHERE `uid`='$uid' AND `utype`='Nurse';";
         if (mysqli_query($con, $qry) && mysqli_query($con, $qryLog)) {
-            echo "<script>alert('Pament Completed');location='nurseProfile.php'</script>";
+            echo "<script>alert('Payment Completed');location='nurseProfile.php'</script>";
         } else {
             echo "<script>alert('Registration Failed');</script>";
         }
     } else {
-        echo "<script>alert('Password Dosent Match');</script>";
+        echo "<script>alert('Password Doesn't Match');</script>";
     }
 }
 include "commonFooter.php";

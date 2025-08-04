@@ -40,7 +40,7 @@ $user = $rowPump['name'];
     </section>
 
     <!-- ======= Contact Section ======= -->
-    <!-- <section id="contact" class="contact">
+     <section id="contact" class="contact">
         <div class="container" data-aos="fade-up" data-aos-delay="100">
 
 
@@ -60,12 +60,12 @@ $user = $rowPump['name'];
 
                         <div class="text-center"><button type="submit" name="submit" class="btn btn-warning">Login</button></div>
                     </form>
-                </div> End Contact Form -->
+                </div><!-- End Contact Form -->
 
     </div>
 
     </div>
-    </section> -->
+    </section>
 
 </main><!-- End #main -->
 

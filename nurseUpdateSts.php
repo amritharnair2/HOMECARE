@@ -10,3 +10,4 @@ if ($res) {
 } else {
     echo "<script>alert('Error Occured...');'</script>";
 }
+?>

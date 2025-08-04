@@ -3,6 +3,7 @@ session_start();
 include "commonHeader.php";
 include "connection.php";
 ?>
+
 <main id="main">
 
     <section class="hero-section inner-page">
@@ -111,7 +112,8 @@ include "connection.php";
         </div>
     </section><!-- End Contact Section -->
 
-</main><!-- End #main -->
+</main>
+<!-- End #main -->
 
 <!-- ======= Footer ======= -->
 <?php
@@ -125,28 +127,31 @@ if (isset($_POST['submit'])) {
     $cPassword = $_POST['cPassword'];
     $qual = $_POST['qual'];
     $exp = $_POST['exp'];
-
     if ($password == $cPassword) {
         $qryChe = "SELECT * FROM `login` WHERE `uname`='$email'";
         $resChe = mysqli_query($con, $qryChe);
         $count = mysqli_num_rows($resChe);
-        if ($count == 0) {
-            $folder = './images/';
+        if ($count==0) {
+            
+            $folder = './docs/';
             $file = $folder . basename($_FILES['txtFile']['name']);
             move_uploaded_file($_FILES['txtFile']['tmp_name'], $file);
 
             $qry = "INSERT INTO `nurses` (`name`,`email`,`phone`,`address`,`district`,`qualification`,`experience`,`doc`) VALUES ('$name','$email','$phone','$address','$district','$qual','$exp','$file')";
             $qryLog = "INSERT INTO `login` (`uid`,`uname`,`password`,`utype`,`status`) VALUES ((SELECT MAX(`nid`) FROM `nurses`), '$email','$password','Nurse','Inactive')";
-            if (mysqli_query($con, $qry) && mysqli_query($con, $qryLog)) {
+           
+            if (mysqli_query($con, $qry) && mysqli_query($con, $qryLog))
+             {
                 echo "<script>alert('Registration Successful');</script>";
-            } else {
-                echo "<script>alert('Registration Failed');</script>";
+            }
+             else {
+                echo "<script>alert('Registration failed');</script>";
             }
         } else {
             echo "<script>alert('User Already Exists...');</script>";
         }
     } else {
-        echo "<script>alert('Password Dosent Match');</script>";
+        echo "<script>alert('Password Doesn't Match');</script>";
     }
 }
 include "commonFooter.php";

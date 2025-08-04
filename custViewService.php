@@ -84,7 +84,7 @@ $count = mysqli_num_rows($res);
                             <td>$row[address]</td>
                             <td>$row[service]</td>
                             <td>$row[cost]</td>
-                            <td><a href='$row[docs]' target='_blank'> Documents</a></td>
+                            <td><a href='$row[docs]'> Documents</a></td>
                             <td><a href='custViewNurFeed.php?nid=$row[nid]'>Feedbacks</a></td>
                             <td><a href='custBookService.php?sid=$row[sid]&nid=$row[nid]'>Book</a></td>
                             </tr>";
@@ -108,7 +108,7 @@ if (isset($_POST['submit'])) {
     $service = $_POST['service'];
     $cost = $_POST['cost'];
 
-    $folder = './images/';
+    $folder = './docs/';
     $file = $folder . basename($_FILES['txtFile']['name']);
     move_uploaded_file($_FILES['txtFile']['tmp_name'], $file);
 

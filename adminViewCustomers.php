@@ -2,7 +2,6 @@
 session_start();
 include "adminHeader.php";
 include "connection.php";
-
 $qryAct = "SELECT * FROM `login`l, `customers`c WHERE l.`uid`=c.`cid` AND l.`utype`='Customer' AND l.`status`='Active'";
 $resAct = mysqli_query($con, $qryAct);
 $actCount = mysqli_num_rows($resAct);

@@ -3,7 +3,7 @@ session_start();
 include "custHeader.php";
 include "connection.php";
 $uid = $_SESSION['uid'];
-$qry = "SELECT * FROM `customers` c, `login`l WHERE c.`cid`='$uid' AND c.`cid`=l.`uid` AND l.`utype`='Customer'";
+$qry = "SELECT * FROM `customers` c,`login`l WHERE c.`cid`='$uid' AND c.`cid`=l.`uid` AND l.`utype`='Customer'";
 $res = mysqli_query($con,$qry);
 $row = mysqli_fetch_array($res);
 ?>
@@ -76,9 +76,9 @@ $row = mysqli_fetch_array($res);
                                 </select>
                             </div>
                         </div>
-                        <!-- <div class="form-group mb-3 ">
+                <!--<div class="form-group mb-3 ">
                 <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
-              </div> -->
+                </div>-->
                         <div class="form-group mb-3 ">
                             <textarea class="form-control" name="address" rows="5" placeholder="Address" required><?php echo $row['address'] ?></textarea>
                         </div>
@@ -95,7 +95,7 @@ $row = mysqli_fetch_array($res);
                         </div>
                         <div class="text-center"><button type="submit" name="submit" class="btn btn-warning">Update</button></div>
                     </form>
-                </div><!-- End Contact Form -->
+                </div> <!--End Contact Form -->
 
             </div>
 
